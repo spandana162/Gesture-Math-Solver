@@ -1,0 +1,14 @@
+{
+  "camera_index": 0,
+  "detection_confidence": 0.7,
+  "tracking_confidence": 0.7,
+  "gesture_cooldown": 1.25,
+  "stability_frames": 3,
+  "max_fps": 30,
+  "voice_enabled": true,
+  "voice_rate": 165,
+  "theme": "cyberpunk",
+  "screenshot_dir": "D:\\mathSolver-improved\\mathSolver\\assets\\screenshots",
+  "show_landmarks": true,
+  "show_guide": true
+}

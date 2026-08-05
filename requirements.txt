@@ -1,0 +1,16 @@
+# Core computer vision and hand tracking
+# NOTE: mediapipe 0.10.x is required -- it provides the `solutions.hands` API.
+# mediapipe 1.0.0 removed that API entirely. 0.10.21 ships wheels for
+# Python 3.9-3.12 only, so Python 3.13+ will NOT work with this project.
+opencv-python==4.11.0.86
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+numpy==1.26.4
+
+# Desktop UI (Tkinter ships with Python; Pillow bridges OpenCV frames to Tk)
+Pillow>=10.0.0
+
+# Offline text-to-speech for the voice assistant.
+# The app still runs without these -- voice output is simply disabled.
+pyttsx3>=2.90
+comtypes>=1.2.0; sys_platform == "win32"
